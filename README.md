@@ -8,6 +8,6 @@
 
 微信群交流：v: LangchainChat（备注来意）
 
-Java生态AIGC大模型产品解决方案，快速构建企业知识库、企业机器人：
+Java生态AIGC大模型产品解决方案，快速落地企业级AI中台应用，欢迎了解LangChat团队产品：
 
-[https://langchat.cn](https://langchat.cn)
+[https://agentic.langchat.cn](https://agentic.langchat.cn)
